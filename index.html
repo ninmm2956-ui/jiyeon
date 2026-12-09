@@ -1,275 +1,1378 @@
 <!DOCTYPE html>
-<html lang="ko" class="scroll-smooth">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#12332a" />
+  <meta name="description" content="김지연 — 병원 원무행정·환자응대 포트폴리오와 자기소개서. 병원행정사·건강보험사 등 직무 자격 5종." />
   <title>김지연 — 병원 원무행정 포트폴리오 &amp; 자기소개서</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Pretendard', 'Inter', 'Plus Jakarta Sans', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
-            serif: ['Cormorant Garamond', 'Georgia', 'serif'],
-            display: ['Plus Jakarta Sans', 'Inter', 'Pretendard', 'sans-serif'],
-          },
-          colors: {
-            paper: '#f7f5f0',
-            card: '#ffffff',
-            ink: '#18181b',
-            muted: '#52525b',
-            line: '#e4e1da',
-            forest: {
-              50: '#eef5f2',
-              100: '#d5e6df',
-              700: '#1f5243',
-              800: '#184236',
-              900: '#12332a',
-            },
-            sand: '#efeae1',
-          },
-          borderRadius: {
-            'bento': '26px',
-            'card': '24px',
-          }
-        }
-      }
-    };
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
   <style>
+    :root {
+      --paper: #f7f5f0;
+      --card: #ffffff;
+      --ink: #18181b;
+      --muted: #52525b;
+      --soft: #6f6f7a;
+      --line: #e4e1da;
+      --line-strong: #d3cec3;
+      --forest-900: #12332a;
+      --forest-800: #184236;
+      --forest-700: #1f5243;
+      --forest-100: #d5e6df;
+      --forest-50: #eef5f2;
+      --sand: #efeae1;
+      --gold: #8a6a2f;
+      --gold-soft: #fbf4e5;
+      --gold-line: #ecdcb8;
+      --radius-lg: 26px;
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --shadow-card: 0 4px 20px -6px rgba(24, 24, 27, 0.05);
+      --shadow-hover: 0 18px 36px -14px rgba(18, 51, 42, 0.13);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --pad-x: clamp(16px, 4.6vw, 32px);
+      --font-sans: "Pretendard", "Inter", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-display: "Plus Jakarta Sans", "Pretendard", -apple-system, sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
     body {
-      background-color: #f7f5f0;
-      color: #18181b;
-      letter-spacing: -0.02em;
-      word-break: keep-all;
+      margin: 0;
+      max-width: 100%;
+      overflow-x: hidden;
+      background-color: var(--paper);
       background-image: radial-gradient(rgba(24, 24, 27, 0.045) 1px, transparent 0);
       background-size: 24px 24px;
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.7;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
     }
 
-    .editorial-card {
-      background: rgba(255, 255, 255, 0.94);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border: 1px solid #e4e1da;
-      border-radius: 26px;
-      box-shadow: 0 4px 20px -6px rgba(24, 24, 27, 0.045);
-      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; }
+    h1, h2, h3, p, ul, figure { margin: 0; }
+    ul { padding: 0; list-style: none; }
+
+    ::selection { background: var(--forest-100); color: var(--forest-900); }
+
+    :focus-visible {
+      outline: 2px solid var(--forest-700);
+      outline-offset: 3px;
+      border-radius: 6px;
     }
 
-    .editorial-card:hover {
+    .wrap {
+      width: 100%;
+      max-width: 1080px;
+      margin-inline: auto;
+      padding-inline: var(--pad-x);
+    }
+
+    .no-print { /* hidden only when printing */ }
+
+    /* ---------- 진행 바 ---------- */
+    .progress-track {
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: 3px;
+      background: rgba(228, 225, 218, 0.75);
+      z-index: 60;
+    }
+    .progress-track > span {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: var(--forest-800);
+      transition: width 0.15s linear;
+    }
+
+    /* ---------- 헤더 ---------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(247, 245, 240, 0.9);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      height: 64px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 600;
+      font-size: 22px;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      color: var(--forest-800);
+      white-space: nowrap;
+    }
+
+    .brand-rule {
+      width: 1px;
+      height: 14px;
+      background: var(--line-strong);
+      flex-shrink: 0;
+    }
+
+    .brand-label {
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .main-nav a {
+      position: relative;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding: 6px 2px;
+      transition: color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .main-nav a::after {
+      content: "";
+      position: absolute;
+      left: 2px;
+      right: 2px;
+      bottom: 0;
+      height: 1.5px;
+      background: var(--forest-800);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.25s var(--ease);
+    }
+
+    .main-nav a:hover,
+    .main-nav a[aria-current="true"] { color: var(--forest-800); }
+    .main-nav a:hover::after,
+    .main-nav a[aria-current="true"]::after { transform: scaleX(1); }
+
+    .print-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 16px;
+      border: 1px solid var(--forest-800);
+      border-radius: 999px;
+      background: var(--forest-800);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 12px -6px rgba(18, 51, 42, 0.5);
+    }
+    .print-btn:hover { background: var(--forest-900); transform: translateY(-1px); }
+    .print-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
+    .print-btn .short { display: none; }
+
+    /* 모바일 섹션 이동 칩 */
+    .mobile-nav {
+      display: none;
+      border-top: 1px solid var(--line);
+      background: rgba(247, 245, 240, 0.96);
+    }
+    .mobile-nav .rail {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding: 9px var(--pad-x);
+      max-width: 100%;
+    }
+    .mobile-nav .rail::-webkit-scrollbar { display: none; }
+    .mobile-nav a {
+      flex: 0 0 auto;
+      padding: 6px 13px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .mobile-nav a:active { background: var(--forest-50); color: var(--forest-800); }
+
+    /* ---------- 공통 섹션 ---------- */
+    main {
+      padding-top: clamp(30px, 5.6vw, 56px);
+      padding-bottom: clamp(56px, 9vw, 96px);
+    }
+
+    .section { scroll-margin-top: 96px; }
+    .section + .section { margin-top: clamp(46px, 7vw, 76px); }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: clamp(20px, 3vw, 28px);
+    }
+
+    .section-kicker {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--forest-800);
+    }
+
+    .section-title {
+      margin-top: 6px;
+      font-size: clamp(21px, 3.4vw, 26px);
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+    }
+
+    .section-note {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 15px;
+      color: var(--soft);
+      white-space: nowrap;
+      padding-bottom: 3px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      transition: transform 0.28s var(--ease), box-shadow 0.28s ease, border-color 0.28s ease;
+      min-width: 0;
+    }
+
+    .card:hover {
       transform: translateY(-3px);
-      box-shadow: 0 18px 36px -14px rgba(18, 51, 42, 0.12);
-      border-color: #cfc9be;
+      box-shadow: var(--shadow-hover);
+      border-color: var(--line-strong);
     }
 
-    .editorial-card-forest {
-      background: #12332a;
-      border: 1px solid #184236;
-      border-radius: 26px;
-      box-shadow: 0 12px 28px -10px rgba(18, 51, 42, 0.25);
-      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+    /* ---------- 히어로 ---------- */
+    .hero { display: flex; flex-direction: column; align-items: flex-start; gap: clamp(16px, 2.6vw, 22px); }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      max-width: 100%;
+      padding: 7px 15px;
+      border: 1px solid var(--forest-100);
+      border-radius: 999px;
+      background: rgba(238, 245, 242, 0.92);
+      color: var(--forest-800);
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      line-height: 1.5;
+      text-transform: uppercase;
+    }
+    .hero-eyebrow .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--forest-800);
+      flex-shrink: 0;
+    }
+    .hero-eyebrow span:last-child { min-width: 0; overflow-wrap: anywhere; }
+
+    .hero-kicker {
+      font-family: var(--font-display);
+      font-size: clamp(10px, 2.4vw, 12px);
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--forest-800);
+      line-height: 1.6;
     }
 
-    .editorial-card-forest:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 20px 38px -12px rgba(18, 51, 42, 0.34);
+    .hero-title {
+      font-size: clamp(31px, 7.4vw, 62px);
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: -0.04em;
+      color: var(--ink);
+      min-height: 2.36em;
+      max-width: 100%;
     }
+    .hero-title .line { display: block; }
+    .hero-title .accent { color: var(--forest-800); }
 
-    .chapter-btn.active {
-      background-color: #184236;
-      color: #ffffff;
-      border-color: #184236;
+    .caret {
+      display: inline-block;
+      width: 3px;
+      height: 0.86em;
+      margin-left: 5px;
+      vertical-align: -0.06em;
+      border-radius: 2px;
+      background: var(--forest-800);
+      animation: caretBlink 0.9s infinite;
     }
+    .caret[hidden] { display: none; }
 
     @keyframes caretBlink {
       0%, 49% { opacity: 1; }
       50%, 100% { opacity: 0; }
     }
 
-    .typewriter-caret {
-      display: inline-block;
-      width: 3px;
-      height: 0.9em;
-      margin-left: 4px;
-      vertical-align: -0.08em;
-      background-color: #184236;
-      border-radius: 2px;
-      animation: caretBlink 0.9s infinite;
+    .role-chip {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+      max-width: 100%;
+      padding: 10px 18px;
+      border: 1px solid var(--forest-100);
+      border-radius: 24px;
+      background: rgba(238, 245, 242, 0.8);
+      font-size: 13.5px;
+      line-height: 1.6;
+    }
+    .role-chip strong { color: var(--forest-800); font-weight: 700; }
+    .role-chip .sep { width: 1px; height: 13px; background: rgba(24, 66, 54, 0.25); flex-shrink: 0; }
+    .role-chip span:last-child { color: var(--ink); font-weight: 500; }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      width: 100%;
+      margin-top: 4px;
     }
 
-    @media print {
-      .no-print { display: none !important; }
-      body { background: #ffffff; background-image: none; }
-      .editorial-card,
-      .editorial-card-forest {
-        box-shadow: none;
-        break-inside: avoid;
+    .stat {
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      justify-content: center;
+    }
+
+    .stat-label {
+      font-family: var(--font-display);
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--soft);
+      line-height: 1.5;
+    }
+
+    .stat-value {
+      font-size: clamp(14px, 2.1vw, 16px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+
+    .stat-sub {
+      font-size: 11.5px;
+      color: var(--soft);
+      letter-spacing: -0.01em;
+      line-height: 1.5;
+    }
+
+    .stat-figure {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 15px;
+      color: var(--forest-800);
+      letter-spacing: 0;
+    }
+
+    /* ---------- 프로필 ---------- */
+    .profile-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+      gap: clamp(16px, 2.6vw, 24px);
+      align-items: stretch;
+    }
+
+    .profile-card {
+      padding: clamp(20px, 3.4vw, 28px);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 20px;
+    }
+
+    .profile-top {
+      display: flex;
+      align-items: flex-start;
+      gap: clamp(16px, 3vw, 22px);
+      min-width: 0;
+    }
+
+    .portrait {
+      width: clamp(88px, 10vw, 126px);
+      aspect-ratio: 7 / 9;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #f2f0ec;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px -10px rgba(24, 24, 27, 0.35);
+    }
+    .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+
+    .profile-info { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+
+    .name-row {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 4px 10px;
+    }
+    .name-row h2 {
+      font-size: clamp(23px, 3.2vw, 30px);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+    .name-row .age {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--soft);
+      white-space: nowrap;
+    }
+
+    .profile-school {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--forest-800);
+      letter-spacing: -0.02em;
+    }
+
+    .profile-field { font-size: 13px; color: var(--soft); }
+
+    .profile-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 16px;
+    }
+    .tag {
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--sand);
+      color: #3f3b33;
+      font-size: 11.5px;
+      font-weight: 500;
+      line-height: 1.6;
+      white-space: nowrap;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .contact-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      min-width: 0;
+      padding: 11px 13px;
+      border: 1px solid transparent;
+      border-radius: 13px;
+      background: var(--paper);
+      text-align: left;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    .contact-btn:hover { background: var(--forest-50); border-color: var(--forest-100); }
+
+    .contact-main {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+      overflow-wrap: anywhere;
+    }
+    .contact-main svg { width: 15px; height: 15px; flex-shrink: 0; color: var(--soft); }
+    .contact-btn:hover .contact-main svg { color: var(--forest-800); }
+
+    .contact-kind {
+      font-family: var(--font-display);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--soft);
+      flex-shrink: 0;
+    }
+
+    .contact-place {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 13px;
+      border-radius: 13px;
+      background: var(--paper);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .contact-place svg { width: 15px; height: 15px; flex-shrink: 0; color: var(--soft); }
+
+    /* ---------- 현장 실습 (포레스트 카드) ---------- */
+    .experience-card {
+      padding: clamp(20px, 3.4vw, 28px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      background: var(--forest-900);
+      border: 1px solid var(--forest-800);
+      border-radius: var(--radius-lg);
+      color: #fff;
+      box-shadow: 0 14px 30px -14px rgba(18, 51, 42, 0.45);
+      min-width: 0;
+    }
+
+    .exp-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .exp-label {
+      display: inline-block;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--forest-100);
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .exp-period {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 14px;
+      color: rgba(213, 230, 223, 0.8);
+    }
+
+    .experience-card h3 {
+      margin-top: 12px;
+      font-size: clamp(18px, 2.6vw, 22px);
+      font-weight: 700;
+      line-height: 1.4;
+      letter-spacing: -0.035em;
+      color: #fff;
+    }
+
+    .experience-card .desc {
+      margin-top: 10px;
+      font-size: 13px;
+      line-height: 1.8;
+      color: rgba(213, 230, 223, 0.88);
+    }
+
+    .exp-list { display: flex; flex-direction: column; gap: 7px; margin-top: 14px; }
+    .exp-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 12px;
+      line-height: 1.7;
+      color: rgba(213, 230, 223, 0.9);
+    }
+    .exp-list li::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      margin-top: 8px;
+      border-radius: 50%;
+      background: var(--forest-100);
+      flex-shrink: 0;
+    }
+    .exp-list strong { color: #fff; font-weight: 600; }
+
+    .exp-foot {
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .exp-foot div {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: rgba(213, 230, 223, 0.75);
+    }
+    .exp-foot span:first-child { flex-shrink: 0; }
+    .exp-foot span:last-child { color: #fff; font-weight: 600; text-align: right; }
+
+    /* ---------- 핵심 역량 ---------- */
+    .competency-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(12px, 2vw, 20px);
+    }
+
+    .competency-card { padding: clamp(20px, 3vw, 26px); display: flex; flex-direction: column; gap: 10px; }
+
+    .comp-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+      flex-wrap: wrap;
+    }
+
+    .comp-num {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--forest-50);
+      color: var(--forest-800);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+
+    .comp-en {
+      font-family: var(--font-display);
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--soft);
+    }
+
+    .competency-card h3 {
+      font-size: 16.5px;
+      font-weight: 700;
+      line-height: 1.5;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+    }
+
+    .competency-card p {
+      font-size: 13.5px;
+      line-height: 1.85;
+      color: var(--muted);
+    }
+
+    /* ---------- 자격 및 수상 ---------- */
+    .credential-highlight {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(12px, 2vw, 18px);
+      margin-bottom: 0;
+    }
+
+    .credential--featured {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: clamp(20px, 3vw, 26px);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-lg);
+      background:
+        linear-gradient(180deg, rgba(238, 245, 242, 0.75) 0%, rgba(255, 255, 255, 0.96) 58%);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      min-width: 0;
+      transition: transform 0.28s var(--ease), box-shadow 0.28s ease;
+    }
+    .credential--featured::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 3px;
+      background: var(--forest-800);
+    }
+    .credential--featured:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+
+    .cred-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+      flex-wrap: wrap;
+    }
+
+    .cred-date {
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--forest-800);
+      white-space: nowrap;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .badge-national {
+      background: var(--forest-900);
+      border: 1px solid var(--forest-900);
+      color: #fff;
+      box-shadow: 0 4px 10px -6px rgba(18, 51, 42, 0.6);
+    }
+    .badge-national::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #d9c48a;
+    }
+    .badge-job {
+      background: var(--forest-50);
+      border: 1px solid var(--forest-100);
+      color: var(--forest-800);
+    }
+    .badge-private {
+      background: #f4f2ec;
+      border: 1px solid var(--line);
+      color: #5c584f;
+    }
+    .badge-honor {
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-line);
+      color: var(--gold);
+    }
+
+    .credential--featured h3 {
+      font-size: clamp(16.5px, 2.4vw, 19px);
+      font-weight: 700;
+      line-height: 1.4;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+    }
+
+    .cred-issuer { font-size: 13px; color: var(--muted); }
+
+    .cred-note {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px dashed var(--line-strong);
+      font-size: 11.5px;
+      line-height: 1.65;
+      color: var(--soft);
+    }
+
+    .cred-ribbon {
+      font-family: var(--font-display);
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .subhead {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 14px;
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--soft);
+    }
+    .subhead::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+
+    .credential-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(12px, 2vw, 18px);
+    }
+
+    .credential {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      padding: clamp(18px, 2.6vw, 22px);
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow-card);
+      min-width: 0;
+      transition: transform 0.25s var(--ease), border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .credential:hover { transform: translateY(-2px); border-color: var(--line-strong); box-shadow: var(--shadow-hover); }
+
+    .credential .body { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+    .credential .cred-date { font-size: 11px; }
+    .credential h3 {
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.45;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+    }
+    .credential .cred-issuer { font-size: 12.5px; }
+
+    /* ---------- 자기소개서 ---------- */
+    .statement-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px 24px;
+      flex-wrap: wrap;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: clamp(20px, 3vw, 28px);
+    }
+
+    .chapter-nav { display: flex; flex-wrap: wrap; gap: 6px; max-width: 100%; }
+
+    .chapter-btn {
+      padding: 7px 13px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      color: var(--muted);
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+      white-space: nowrap;
+    }
+    .chapter-btn:hover { border-color: var(--forest-800); color: var(--forest-800); }
+    .chapter-btn.active { background: var(--forest-800); border-color: var(--forest-800); color: #fff; }
+
+    .statement-list { display: flex; flex-direction: column; gap: clamp(14px, 2.4vw, 20px); }
+
+    .statement-panel { padding: clamp(20px, 3.6vw, 32px); }
+
+    .panel-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px 18px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .panel-title-row { display: flex; align-items: flex-start; gap: 12px; min-width: 0; }
+
+    .panel-num {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 19px;
+      font-weight: 600;
+      line-height: 1.4;
+      color: var(--forest-800);
+      flex-shrink: 0;
+    }
+
+    .panel-head h3 {
+      font-size: clamp(15.5px, 2.2vw, 18px);
+      font-weight: 700;
+      line-height: 1.5;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+    }
+
+    .panel-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .panel-tag {
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 500;
+      line-height: 1.7;
+      white-space: nowrap;
+    }
+    .panel-tag.forest { background: var(--forest-50); color: var(--forest-800); }
+    .panel-tag.sand { background: var(--sand); color: #3f3b33; }
+
+    .panel-body {
+      font-size: 14.5px;
+      line-height: 1.95;
+      color: var(--muted);
+      letter-spacing: -0.015em;
+    }
+    .panel-body strong { color: var(--ink); font-weight: 600; }
+
+    /* ---------- 푸터 ---------- */
+    .site-footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 34px;
+      text-align: center;
+    }
+    .site-footer p {
+      font-family: var(--font-display);
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--soft);
+      line-height: 1.8;
+    }
+
+    /* ---------- 토스트 ---------- */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translate(-50%, 8px);
+      z-index: 70;
+      max-width: calc(100vw - 32px);
+      padding: 11px 18px;
+      border-radius: 999px;
+      background: var(--forest-900);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 500;
+      text-align: center;
+      box-shadow: 0 12px 28px -10px rgba(18, 51, 42, 0.55);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    /* ---------- 반응형 ---------- */
+    @media (max-width: 1000px) {
+      .profile-grid { grid-template-columns: minmax(0, 1fr); }
+      .main-nav { display: none; }
+      .brand-label { display: none; }
+      .brand-rule { display: none; }
+      .mobile-nav { display: block; }
+      .section { scroll-margin-top: 118px; }
+    }
+
+    @media (min-width: 1001px) and (max-width: 1180px) {
+      .main-nav { gap: 17px; }
+    }
+
+    @media (max-width: 760px) {
+      .competency-grid,
+      .credential-highlight,
+      .credential-grid { grid-template-columns: minmax(0, 1fr); }
+      .section-note { display: none; }
+      .stat-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+      .stat { flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 16px; }
+      .stat-label { flex: 0 0 auto; }
+      .stat-value { text-align: right; }
+      .stat-sub { display: none; }
+    }
+
+    @media (max-width: 560px) {
+      .contact-grid { grid-template-columns: minmax(0, 1fr); }
+      .print-btn { padding: 9px 13px; }
+      .print-btn .full { display: none; }
+      .print-btn .short { display: inline; }
+      .panel-head { flex-direction: column; }
+      .panel-tags { padding-left: 31px; }
+      .hero-title { min-height: 2.36em; }
+    }
+
+    @media (max-width: 400px) {
+      .brand-name { font-size: 20px; }
+      .profile-top { gap: 14px; }
+      .portrait { width: 84px; border-radius: 15px; }
+      .panel-tags { padding-left: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
       }
-      .editorial-card { border: 1px solid #d4d4d8; }
-      .editorial-card-forest {
+      .caret { display: none !important; }
+    }
+
+    /* ---------- 인쇄 ---------- */
+    @page { margin: 13mm 12mm; }
+
+    @media print {
+      html, body {
+        overflow: visible !important;
+        background: #fff !important;
+        background-image: none !important;
+        color: #111 !important;
+        font-size: 10.5pt;
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+      /* PDF 뷰어(iOS PDFKit 등)가 box-shadow를 불투명 회색 사각형으로 그리는 문제 방지 */
+      *, *::before, *::after { box-shadow: none !important; }
+      img { max-width: 100% !important; height: auto; }
+      .no-print,
+      .progress-track,
+      .site-header,
+      .mobile-nav,
+      .chapter-nav,
+      .toast { display: none !important; }
+
+      .wrap { width: 100% !important; max-width: 100% !important; padding-inline: 0 !important; margin-inline: 0 !important; }
+
+      main { width: 100% !important; padding-top: 0; padding-bottom: 0; }
+      /* 인쇄 시 페이지 테두리에 너무 붙지 않도록 안쪽 안전 여백 */
+      main.wrap { padding-inline: 3pt !important; }
+      .section { margin-top: 16pt !important; scroll-margin-top: 0; }
+      .section + .section { margin-top: 18pt !important; }
+      .section-head, .statement-head { padding-bottom: 6pt; margin-bottom: 9pt; }
+      .section-kicker, .section-title { color: #12332a !important; }
+
+      .hero { gap: 6pt; }
+      .hero-eyebrow { border: 1px solid #cfc9be; background: #f4f2ec; color: #12332a; }
+      .hero-kicker { color: #12332a; }
+      /* 인쇄 시에는 타이핑 효과의 중간 상태가 아니라 히어로 제목 전체를 진한 단색으로 출력 */
+      .hero-title {
+        font-size: 24pt;
+        line-height: 1.2;
+        min-height: 0;
+        color: #12332a !important;
+        background: none !important;
+        -webkit-text-fill-color: #12332a !important;
+      }
+      .hero-title .line {
+        background: none !important;
+        -webkit-text-fill-color: #12332a !important;
+      }
+      .hero-title .line > span:not(.caret) { display: none !important; }
+      .hero-title .line:first-child::before {
+        content: "첫 응대부터,";
+        color: #12332a !important;
+        -webkit-text-fill-color: #12332a !important;
+      }
+      .hero-title .line.accent::before {
+        content: "신뢰를 만듭니다.";
+        color: #12332a !important;
+        -webkit-text-fill-color: #12332a !important;
+      }
+      .hero-title .accent { color: #12332a !important; }
+      .caret { display: none !important; }
+      .role-chip { border: 1px solid #d8d3c8; background: #f7f5f0; padding: 6pt 10pt; }
+      .stat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 7pt; margin-top: 4pt; }
+      .stat {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        justify-content: flex-start !important;
+        padding: 8pt 10pt;
+      }
+      .stat-value { text-align: left !important; }
+
+      .profile-grid { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr) !important; }
+      .competency-grid, .credential-grid, .credential-highlight {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      }
+      .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+      .section-head, .statement-head { break-after: avoid; page-break-after: avoid; }
+      .subhead { break-after: avoid; page-break-after: avoid; }
+      /* 자기소개서는 새 페이지 맨 위에서 라벨·제목과 함께 시작 (고아 라벨 방지) */
+      #statement { break-before: page; page-break-before: always; margin-top: 0 !important; }
+      #statement .statement-head { display: block; break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+      .panel-tags { padding-left: 0 !important; }
+
+      .card, .credential, .credential--featured, .experience-card {
+        box-shadow: none !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+        transform: none !important;
+      }
+      .card, .credential { border: 1px solid #d8d3c8 !important; background: #fff !important; }
+
+      .profile-grid, .competency-grid, .credential-highlight, .credential-grid { gap: 8pt; }
+      .profile-card { padding: 11pt 12pt; }
+      /* 프로필 사진: 회색 배경·그림자 없이 흰 카드 위에 얇은 테두리만 */
+      .portrait {
+        width: 26mm;
+        background: #fff !important;
+        border: 1px solid #d8d3c8 !important;
+        box-shadow: none !important;
+        overflow: hidden;
+      }
+      .portrait img {
+        display: block;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover;
+        object-position: top center;
+      }
+      /* A4 폭을 넘지 않도록 긴 단어(이메일 등) 강제 줄바꿈 */
+      .profile-info, .name-row, .name-row h2, .name-row .age, .profile-school, .profile-field { min-width: 0; max-width: 100%; }
+      .name-row .age { white-space: normal !important; }
+      .contact-btn { min-width: 0; gap: 6pt; padding: 8pt; overflow-wrap: anywhere; }
+      /* 좁은 A4 폭에서 이메일이 한 줄에 들어가도록 인쇄에서는 Phone/Email 라벨 숨김 */
+      .contact-kind { display: none !important; }
+      .contact-main { min-width: 0; gap: 6px; font-size: 11.5px; letter-spacing: -0.03em; }
+      .contact-main svg { width: 13px; height: 13px; }
+      .contact-main span { min-width: 0; overflow-wrap: anywhere; }
+      .stat-label, .stat-value, .stat-sub { overflow-wrap: anywhere; }
+      .card, .credential, .credential--featured, .experience-card, .statement-panel { max-width: 100% !important; }
+
+      .experience-card {
         background: #12332a !important;
-        color: #ffffff !important;
+        color: #fff !important;
+        border: 1px solid #12332a !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        padding: 12pt;
+      }
+      .experience-card h3, .exp-foot span:last-child { color: #fff !important; }
+
+      .credential--featured {
+        background: #fff !important;
+        border: 1px solid #cfc9be !important;
+        padding: 11pt 12pt;
+      }
+      .credential--featured::before { display: none; }
+      .badge-national, .badge-job, .badge-private, .badge-honor, .comp-num, .tag, .panel-tag {
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
       }
-      .statement-panel { display: block !important; }
-      .typewriter-caret { display: none !important; }
+
+      .statement-panel { display: block !important; padding: 12pt; break-inside: avoid; page-break-inside: avoid; }
+      .panel-body { font-size: 9.6pt; line-height: 1.75; color: #333 !important; }
+      .statement-list { gap: 8pt; }
+
+      .site-footer { padding: 10pt 0 0; }
+      .site-footer p { color: #666; }
     }
   </style>
 </head>
-<body class="antialiased selection:bg-forest-100 selection:text-forest-900">
+<body>
 
-  <div class="fixed top-0 left-0 right-0 h-[3px] bg-stone-200/70 z-50 no-print">
-    <div id="progress-bar" class="h-full bg-forest-800 w-0 transition-all duration-150"></div>
-  </div>
+  <div class="progress-track no-print" aria-hidden="true"><span id="progress-bar"></span></div>
 
-  <header class="sticky top-0 z-40 bg-paper/85 backdrop-blur-md border-b border-line no-print">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-      <a href="#" class="flex items-center gap-2.5 group shrink-0">
-        <span class="font-serif italic text-xl font-semibold text-forest-800 tracking-tight">Ji-Yeon Kim</span>
-        <span class="hidden sm:inline-block h-3.5 w-[1px] bg-stone-300"></span>
-        <span class="hidden sm:inline-block font-display text-[11px] font-semibold uppercase tracking-[0.18em] text-muted group-hover:text-forest-800 transition">Portfolio</span>
+  <header class="site-header no-print">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="맨 위로">
+        <span class="brand-name">Ji-Yeon Kim</span>
+        <span class="brand-rule"></span>
+        <span class="brand-label">Portfolio</span>
       </a>
 
-      <nav aria-label="주요 섹션 이동" class="hidden md:flex items-center gap-7 text-xs font-display font-medium tracking-wider text-muted">
-        <a href="#profile" class="hover:text-forest-800 transition p-1">PROFILE</a>
-        <a href="#competencies" class="hover:text-forest-800 transition p-1">COMPETENCIES</a>
-        <a href="#experience" class="hover:text-forest-800 transition p-1">EXPERIENCE</a>
-        <a href="#credentials" class="hover:text-forest-800 transition p-1">CREDENTIALS</a>
-        <a href="#statement" class="hover:text-forest-800 transition p-1">STATEMENT</a>
+      <nav class="main-nav" aria-label="주요 섹션 이동">
+        <a href="#profile">PROFILE</a>
+        <a href="#competencies">COMPETENCIES</a>
+        <a href="#experience">EXPERIENCE</a>
+        <a href="#credentials">CREDENTIALS</a>
+        <a href="#statement">STATEMENT</a>
       </nav>
 
-      <button
-        type="button"
-        onclick="handlePrint()"
-        class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-medium bg-forest-800 text-white hover:bg-forest-900 transition cursor-pointer shadow-xs shrink-0"
-      >
-        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+      <button type="button" class="print-btn" onclick="handlePrint()">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
         </svg>
-        <span>PDF 저장 / 인쇄</span>
+        <span class="full">PDF 저장 / 인쇄</span>
+        <span class="short">PDF</span>
       </button>
+    </div>
+
+    <div class="mobile-nav">
+      <div class="rail" aria-label="섹션 바로가기">
+        <a href="#profile">PROFILE</a>
+        <a href="#competencies">역량</a>
+        <a href="#experience">실습</a>
+        <a href="#credentials">자격</a>
+        <a href="#statement">자소서</a>
+      </div>
     </div>
   </header>
 
-  <main class="max-w-5xl mx-auto px-4 sm:px-6 pt-10 sm:pt-14 pb-24 space-y-14 sm:space-y-16">
+  <main id="top" class="wrap">
 
-    <!-- 히어로 섹션 -->
-    <section class="space-y-5">
-      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest-50/90 border border-forest-100 text-forest-800 text-[11px] sm:text-xs font-display font-semibold tracking-[0.14em] uppercase shadow-2xs">
-        <span class="w-1.5 h-1.5 rounded-full bg-forest-800 shrink-0"></span>
-        <span>HOSPITAL ADMINISTRATION · PATIENT EXPERIENCE</span>
+    <!-- 히어로 -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-eyebrow">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Hospital Admin · Patient Experience</span>
       </div>
 
-      <div class="font-display text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-forest-800 pt-1">
-        HOSPITAL ADMINISTRATION &amp; PATIENT CARE
-      </div>
+      <div class="hero-kicker">Hospital Administration &amp; Patient Care</div>
 
-      <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-ink leading-[1.15] min-h-[2.35em]">
-        <span id="typed-line-1" class="text-ink"></span><span id="caret-line-1" class="typewriter-caret"></span><br />
-        <span id="typed-line-2" class="text-forest-800"></span><span id="caret-line-2" class="typewriter-caret hidden"></span>
+      <h1 class="hero-title" id="hero-title">
+        <span class="line"><span id="typed-1">첫 응대부터,</span><span class="caret" id="caret-1"></span></span>
+        <span class="line accent"><span id="typed-2">신뢰를 만듭니다.</span><span class="caret" id="caret-2" hidden></span></span>
       </h1>
 
-      <div class="pt-1 flex flex-wrap items-center gap-3">
-        <div class="inline-flex items-center gap-3 px-5 py-2.5 rounded-full bg-forest-50/85 border border-forest-100 text-sm shadow-2xs">
-          <span class="font-semibold text-forest-800">지원 직무</span>
-          <span class="h-3.5 w-[1px] bg-forest-800/25"></span>
-          <span class="font-medium text-ink">병원 행정 · 원무 · 환자응대 · 병원 CS</span>
-        </div>
+      <div class="role-chip">
+        <strong>지원 직무</strong>
+        <span class="sep" aria-hidden="true"></span>
+        <span>병원 행정 · 원무 · 환자응대 · 병원 CS</span>
       </div>
 
-      <!-- 요약 지표 카드 -->
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-2">
-        <div class="editorial-card px-5 py-4 flex items-center justify-between gap-3">
-          <div>
-            <span class="block font-display text-[10px] font-semibold uppercase tracking-widest text-muted">CERTIFICATIONS</span>
-            <span class="text-base font-bold text-ink mt-0.5 block">직무 자격 3종</span>
-          </div>
+      <div class="stat-grid">
+        <div class="stat card">
+          <span class="stat-label">Certifications</span>
+          <span class="stat-value">직무 자격 5종</span>
+          <span class="stat-sub">국가공인 1 · 직무 1 · 민간 3</span>
         </div>
-
-        <div class="editorial-card px-5 py-4 flex items-center justify-between gap-3">
-          <div>
-            <span class="block font-display text-[10px] font-semibold uppercase tracking-widest text-muted">현장 실습</span>
-            <span class="text-base font-bold text-ink mt-0.5 block">원무과 1개월 · 협회 1개월</span>
-          </div>
+        <div class="stat card">
+          <span class="stat-label">현장 실습</span>
+          <span class="stat-value">원무과 1개월 · 협회 1개월</span>
+          <span class="stat-sub">접수·수납·예약·청구 흐름</span>
         </div>
-
-        <div class="editorial-card px-5 py-4 flex items-center justify-between gap-3">
-          <div>
-            <span class="block font-display text-[10px] font-semibold uppercase tracking-widest text-muted">SCHOLARSHIP</span>
-            <span class="text-base font-bold text-ink mt-0.5 block">성적 장학생 선발</span>
-          </div>
+        <div class="stat card">
+          <span class="stat-label">Scholarship</span>
+          <span class="stat-value">성적 장학생 선발</span>
+          <span class="stat-sub">경기도민회 장학회 · 2024</span>
         </div>
       </div>
     </section>
 
-    <!-- 프로필 + 현장 실습 벤토 그리드 -->
-    <section id="profile" class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 scroll-mt-24">
+    <!-- 프로필 + 현장 실습 -->
+    <section id="profile" class="section profile-grid" aria-label="프로필과 현장 실습">
 
-      <div class="lg:col-span-7 editorial-card p-6 sm:p-7 flex flex-col justify-between gap-6">
-        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-5">
-          <!-- 프로필 사진 프레임 -->
-          <div class="w-28 h-36 sm:w-32 sm:h-40 rounded-2xl overflow-hidden border border-line bg-[#e4e7ee] shrink-0 shadow-xs">
-            <img
-              id="portrait-img"
-              src="./profile.jpg"
-              alt="김지연 프로필 사진"
-              class="w-full h-full object-cover object-top"
-            />
+      <div class="card profile-card">
+        <div class="profile-top">
+          <div class="portrait">
+            <img src="data:image/jpeg;base64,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" alt="김지연 프로필 사진" width="126" height="162" />
           </div>
 
-          <div class="space-y-2 flex-1 min-w-0">
-            <div class="flex flex-wrap items-baseline gap-2.5">
-              <h2 class="text-2xl sm:text-3xl font-bold text-ink">김지연</h2>
-              <span class="text-sm text-muted font-medium">2004년생 (만 22세)</span>
+          <div class="profile-info">
+            <div class="name-row">
+              <h2>김지연</h2>
+              <span class="age">2004년생 (만 22세)</span>
             </div>
-            <p class="text-base font-semibold text-forest-800">협성대학교 보건관리학과</p>
-            <p class="text-sm text-muted">지원 분야 · (신입)</p>
-            <div class="pt-1 flex flex-wrap gap-1.5">
-              <span class="px-2.5 py-1 rounded-lg bg-sand text-ink text-xs font-medium">병원 행정</span>
-              <span class="px-2.5 py-1 rounded-lg bg-sand text-ink text-xs font-medium">원무</span>
-              <span class="px-2.5 py-1 rounded-lg bg-sand text-ink text-xs font-medium">환자응대</span>
-              <span class="px-2.5 py-1 rounded-lg bg-sand text-ink text-xs font-medium">병원 CS</span>
-            </div>
+            <p class="profile-school">협성대학교 보건관리학과</p>
+            <p class="profile-field">지원 분야 · (신입)</p>
           </div>
         </div>
 
-        <div class="pt-5 border-t border-line grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
-          <button
-            type="button"
-            onclick="copyValue('010-6211-6831', '연락처가 복사되었습니다.')"
-            class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-paper hover:bg-forest-50 border border-transparent hover:border-forest-100 text-ink transition text-left group cursor-pointer"
-          >
-            <span class="flex items-center gap-2 font-medium">
-              <svg class="w-4 h-4 text-muted group-hover:text-forest-800 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+        <div class="profile-tags">
+          <span class="tag">병원 행정</span>
+          <span class="tag">원무</span>
+          <span class="tag">환자응대</span>
+          <span class="tag">병원 CS</span>
+        </div>
+
+        <div class="contact-grid">
+          <button type="button" class="contact-btn" onclick="copyValue('010-6211-6831', '연락처가 복사되었습니다.')">
+            <span class="contact-main">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
               </svg>
               <span>010-6211-6831</span>
             </span>
-            <span class="text-[10px] font-display font-semibold text-muted group-hover:text-forest-800 tracking-wider">PHONE</span>
+            <span class="contact-kind">Phone</span>
           </button>
 
-          <button
-            type="button"
-            onclick="copyValue('hinmm2956@naver.com', '이메일이 복사되었습니다.')"
-            class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-paper hover:bg-forest-50 border border-transparent hover:border-forest-100 text-ink transition text-left group cursor-pointer"
-          >
-            <span class="flex items-center gap-2 font-medium truncate">
-              <svg class="w-4 h-4 text-muted group-hover:text-forest-800 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <button type="button" class="contact-btn" onclick="copyValue('hinmm2956@naver.com', '이메일이 복사되었습니다.')">
+            <span class="contact-main">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
-              <span class="truncate">hinmm2956@naver.com</span>
+              <span>hinmm2956@<wbr />naver.com</span>
             </span>
-            <span class="text-[10px] font-display font-semibold text-muted group-hover:text-forest-800 tracking-wider ml-1">EMAIL</span>
+            <span class="contact-kind">Email</span>
           </button>
 
-          <div class="sm:col-span-2 flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-paper text-muted">
-            <svg class="w-4 h-4 text-muted shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <div class="contact-place">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
               <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
             </svg>
@@ -278,229 +1381,279 @@
         </div>
       </div>
 
-      <!-- 우측: 현장 실습 카드 -->
-      <div id="experience" class="lg:col-span-5 editorial-card-forest p-6 sm:p-7 text-white flex flex-col justify-between gap-6 scroll-mt-24">
-        <div class="space-y-3.5">
-          <div class="flex items-center justify-between">
-            <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-forest-100 text-[11px] font-display font-semibold tracking-widest uppercase">
-              현장 실습
-            </span>
-            <span class="font-serif italic text-forest-100/80 text-sm">2 Months Total</span>
+      <div id="experience" class="experience-card section" aria-label="현장 실습">
+        <div>
+          <div class="exp-head">
+            <span class="exp-label">현장 실습</span>
+            <span class="exp-period">2 Months Total</span>
           </div>
-          <h3 class="text-2xl font-bold text-white pt-0.5">원무과 실습 1개월 · 협회 실습 1개월</h3>
-          <p class="text-sm text-forest-100/85 leading-relaxed">
-            원무과 1개월 실습으로 접수·수납·예약·제증명 및 청구 흐름을 익혔고, 협회 1개월 실습으로 보건의료 행정과 유관 기관 소통 체계를 경험했습니다.
+          <h3>원무과 실습 1개월 · 협회 실습 1개월</h3>
+          <p class="desc">
+            원무과 1개월 실습으로 접수·수납·예약·제증명 및 청구 흐름을 익혔고,
+            협회 1개월 실습으로 보건의료 행정과 유관 기관 소통 체계를 경험했습니다.
           </p>
-          <ul class="space-y-1.5 text-xs text-forest-100/90 pt-1">
-            <li class="flex items-center gap-2">
-              <span class="w-1.5 h-1.5 rounded-full bg-forest-100 shrink-0"></span>
-              <span><strong>원무과 실습 1개월:</strong> 외래·입원 안내, 수납·예약, OCS/EMR 문서 및 청구 보조</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <span class="w-1.5 h-1.5 rounded-full bg-forest-100 shrink-0"></span>
-              <span><strong>협회 실습 1개월:</strong> 행정 문서 정리, 보건의료 안내 및 기관 협업 실무</span>
-            </li>
+          <ul class="exp-list">
+            <li><span><strong>원무과 1개월:</strong> 외래·입원 안내, 수납·예약, OCS/EMR 문서 및 청구 보조</span></li>
+            <li><span><strong>협회 1개월:</strong> 행정 문서 정리, 보건의료 안내 및 기관 협업 실무</span></li>
           </ul>
         </div>
 
-        <div class="pt-5 border-t border-white/15 space-y-2 text-xs">
-          <div class="flex items-center justify-between gap-2 text-forest-100/75">
-            <span class="shrink-0">전공</span>
-            <span class="text-white font-medium text-right">협성대학교 보건관리학과</span>
-          </div>
-          <div class="flex items-center justify-between gap-2 text-forest-100/75">
-            <span class="shrink-0">지원 직무</span>
-            <span class="text-white font-semibold text-right">병원 행정 · 원무 · 환자응대 · 병원 CS</span>
-          </div>
+        <div class="exp-foot">
+          <div><span>전공</span><span>협성대학교 보건관리학과</span></div>
+          <div><span>지원 직무</span><span>병원 행정 · 원무 · 환자응대 · 병원 CS</span></div>
         </div>
       </div>
     </section>
 
     <!-- 핵심 실무 역량 -->
-    <section id="competencies" class="space-y-6 scroll-mt-24">
-      <div class="flex items-end justify-between border-b border-line pb-4">
+    <section id="competencies" class="section" aria-labelledby="competencies-title">
+      <div class="section-head">
         <div>
-          <span class="text-xs font-display font-semibold text-forest-800 tracking-widest uppercase">Core Competencies</span>
-          <h2 class="text-2xl font-bold text-ink mt-1">핵심 실무 역량</h2>
+          <span class="section-kicker">Core Competencies</span>
+          <h2 class="section-title" id="competencies-title">핵심 실무 역량</h2>
         </div>
-        <span class="font-serif italic text-muted text-sm hidden sm:inline">Practical Strengths</span>
+        <span class="section-note">Practical Strengths</span>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
-        <div class="editorial-card p-6 space-y-2.5">
-          <div class="flex items-center justify-between">
-            <span class="px-2.5 py-0.5 rounded-full bg-forest-50 text-forest-800 text-xs font-semibold">01 · 원무 행정</span>
-            <span class="font-display text-[11px] font-semibold text-muted uppercase tracking-wider">Administration</span>
+      <div class="competency-grid">
+        <article class="card competency-card">
+          <div class="comp-head">
+            <span class="comp-num">01 · 원무 행정</span>
+            <span class="comp-en">Administration</span>
           </div>
-          <h3 class="text-lg font-bold text-ink">정확한 접수·수납·예약 및 제증명 실무</h3>
-          <p class="text-sm text-muted leading-relaxed">
-            원무과 1개월 실습과 병원원무행정전문가 1급 과정을 바탕으로 환자 동선 안내, 진료 예약·수납 확인, 의무기록 및 제증명 발급 절차 등 기본기를 꼼꼼히 다졌습니다.
+          <h3>정확한 접수·수납·예약 및 제증명 실무</h3>
+          <p>
+            원무과 1개월 실습과 병원행정사·병원원무행정전문가 1급 과정을 바탕으로 환자 동선 안내,
+            진료 예약·수납 확인, 의무기록 및 제증명 발급 절차 등 기본기를 꼼꼼히 다졌습니다.
           </p>
-        </div>
+        </article>
 
-        <div class="editorial-card p-6 space-y-2.5">
-          <div class="flex items-center justify-between">
-            <span class="px-2.5 py-0.5 rounded-full bg-forest-50 text-forest-800 text-xs font-semibold">02 · 환자응대 &amp; CS</span>
-            <span class="font-display text-[11px] font-semibold text-muted uppercase tracking-wider">Patient CS</span>
+        <article class="card competency-card">
+          <div class="comp-head">
+            <span class="comp-num">02 · 환자응대 &amp; CS</span>
+            <span class="comp-en">Patient CS</span>
           </div>
-          <h3 class="text-lg font-bold text-ink">긴장한 환자와 보호자를 안심시키는 첫인상</h3>
-          <p class="text-sm text-muted leading-relaxed">
-            병원코디네이터 및 병원코디네이터CS 자격을 기반으로, 몸과 마음이 지친 방문객이 복잡한 절차 속에서도 명료하고 따뜻한 안내를 받을 수 있도록 응대합니다.
+          <h3>긴장한 환자와 보호자를 안심시키는 첫인상</h3>
+          <p>
+            병원코디네이터 및 병원코디네이터CS 자격을 기반으로, 몸과 마음이 지친 방문객이
+            복잡한 절차 속에서도 명료하고 따뜻한 안내를 받을 수 있도록 응대합니다.
           </p>
-        </div>
+        </article>
 
-        <div class="editorial-card p-6 space-y-2.5">
-          <div class="flex items-center justify-between">
-            <span class="px-2.5 py-0.5 rounded-full bg-forest-50 text-forest-800 text-xs font-semibold">03 · 보건의료 이해</span>
-            <span class="font-display text-[11px] font-semibold text-muted uppercase tracking-wider">Healthcare Insight</span>
+        <article class="card competency-card">
+          <div class="comp-head">
+            <span class="comp-num">03 · 보건의료 이해</span>
+            <span class="comp-en">Healthcare Insight</span>
           </div>
-          <h3 class="text-lg font-bold text-ink">전공 지식과 협회 실습을 통한 행정 시야</h3>
-          <p class="text-sm text-muted leading-relaxed">
-            보건관리학 전공 학습과 협회 1개월 실습을 통해 의료기관 운영 구조와 행정 문서 흐름을 폭넓게 이해하고, 실수 없는 기록 관리와 기밀 유지를 철저히 지킵니다.
+          <h3>전공 지식과 협회 실습을 통한 행정 시야</h3>
+          <p>
+            보건관리학 전공 학습과 협회 1개월 실습을 통해 의료기관 운영 구조와 행정 문서 흐름을
+            폭넓게 이해하고, 건강보험사 자격을 통해 건강보험 청구·심사 구조에 대한 이해를 넓혔습니다.
+            실수 없는 기록 관리와 기밀 유지를 철저히 지킵니다.
           </p>
-        </div>
+        </article>
 
-        <div class="editorial-card p-6 space-y-2.5">
-          <div class="flex items-center justify-between">
-            <span class="px-2.5 py-0.5 rounded-full bg-forest-50 text-forest-800 text-xs font-semibold">04 · 실행력 &amp; 협업</span>
-            <span class="font-display text-[11px] font-semibold text-muted uppercase tracking-wider">Execution &amp; Teamwork</span>
+        <article class="card competency-card">
+          <div class="comp-head">
+            <span class="comp-num">04 · 실행력 &amp; 협업</span>
+            <span class="comp-en">Execution &amp; Teamwork</span>
           </div>
-          <h3 class="text-lg font-bold text-ink">망설임 없이 부딪혀 결과를 만드는 태도</h3>
-          <p class="text-sm text-muted leading-relaxed">
-            새로운 시스템이나 낯선 업무 앞에서도 걱정보다 직접 행동으로 익히는 추진력을 갖추었으며, 바쁜 원무 현장에서도 동료들과 원활히 소통하며 제 몫을 다합니다.
+          <h3>망설임 없이 부딪혀 결과를 만드는 태도</h3>
+          <p>
+            새로운 시스템이나 낯선 업무 앞에서도 걱정보다 직접 행동으로 익히는 추진력을 갖추었으며,
+            바쁜 원무 현장에서도 동료들과 원활히 소통하며 제 몫을 다합니다.
           </p>
-        </div>
+        </article>
       </div>
     </section>
 
-    <!-- 자격 및 수상 내역 -->
-    <section id="credentials" class="space-y-6 scroll-mt-24">
-      <div class="flex items-end justify-between border-b border-line pb-4">
+    <!-- 자격 및 수상 -->
+    <section id="credentials" class="section" aria-labelledby="credentials-title">
+      <div class="section-head">
         <div>
-          <span class="text-xs font-display font-semibold text-forest-800 tracking-widest uppercase">Credentials &amp; Honors</span>
-          <h2 class="text-2xl font-bold text-ink mt-1">자격 및 수상 내역</h2>
+          <span class="section-kicker">Credentials &amp; Honors</span>
+          <h2 class="section-title" id="credentials-title">자격 및 수상 내역</h2>
         </div>
-        <span class="font-serif italic text-muted text-sm hidden sm:inline">Verified Milestones</span>
+        <span class="section-note">Verified Milestones</span>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <div class="editorial-card p-6 flex items-start justify-between gap-4">
-          <div class="space-y-1">
-            <span class="text-xs font-display font-semibold text-forest-800">2026.02</span>
-            <h3 class="text-base font-bold text-ink">병원원무행정전문가 1급 최종합격</h3>
-            <p class="text-sm text-muted">한국교육검정원</p>
+      <div class="credential-highlight">
+        <article class="credential--featured">
+          <div class="cred-top">
+            <span class="cred-date">2026.12</span>
+            <span class="badge badge-national">국가공인</span>
           </div>
-          <span class="px-2.5 py-1 rounded-lg bg-forest-50 text-forest-800 text-xs font-semibold shrink-0">자격증</span>
-        </div>
+          <span class="cred-ribbon">New · 2026</span>
+          <h3>병원행정사 최종합격</h3>
+          <p class="cred-issuer">대한병원행정관리자협회</p>
+          <p class="cred-note">자격증 발급 예정 2027.03 · 합격확인서 보유</p>
+        </article>
 
-        <div class="editorial-card p-6 flex items-start justify-between gap-4">
-          <div class="space-y-1">
-            <span class="text-xs font-display font-semibold text-forest-800">2026.02</span>
-            <h3 class="text-base font-bold text-ink">병원코디네이터 최종합격</h3>
-            <p class="text-sm text-muted">한국교육검정원</p>
+        <article class="credential--featured">
+          <div class="cred-top">
+            <span class="cred-date">2026.12</span>
+            <span class="badge badge-job">직무자격</span>
           </div>
-          <span class="px-2.5 py-1 rounded-lg bg-forest-50 text-forest-800 text-xs font-semibold shrink-0">자격증</span>
-        </div>
+          <span class="cred-ribbon">New · 2026</span>
+          <h3>건강보험사 최종합격</h3>
+          <p class="cred-issuer">대한병원행정관리자협회</p>
+          <p class="cred-note">대한병원행정관리자협회 시행 · 최종합격</p>
+        </article>
 
-        <div class="editorial-card p-6 flex items-start justify-between gap-4">
-          <div class="space-y-1">
-            <span class="text-xs font-display font-semibold text-forest-800">2026.02</span>
-            <h3 class="text-base font-bold text-ink">병원코디네이터CS 최종합격</h3>
-            <p class="text-sm text-muted">한국교육검정원</p>
+        <article class="credential--featured">
+          <div class="cred-top">
+            <span class="cred-date">2026.02</span>
+            <span class="badge badge-private">민간자격</span>
           </div>
-          <span class="px-2.5 py-1 rounded-lg bg-forest-50 text-forest-800 text-xs font-semibold shrink-0">자격증</span>
-        </div>
+          <span class="cred-ribbon">Certified</span>
+          <h3>병원원무행정전문가 1급 최종합격</h3>
+          <p class="cred-issuer">한국교육검정원</p>
+          <p class="cred-note">한국교육검정원 시행 · 자격증 취득 완료</p>
+        </article>
 
-        <div class="editorial-card p-6 flex items-start justify-between gap-4">
-          <div class="space-y-1">
-            <span class="text-xs font-display font-semibold text-amber-800">2024.07</span>
-            <h3 class="text-base font-bold text-ink">경기도민회 장학회 장학생 선발</h3>
-            <p class="text-sm text-muted">경기도민회</p>
+        <article class="credential--featured">
+          <div class="cred-top">
+            <span class="cred-date">2026.02</span>
+            <span class="badge badge-private">민간자격</span>
           </div>
-          <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-900 text-xs font-semibold shrink-0">장학</span>
-        </div>
+          <span class="cred-ribbon">Certified</span>
+          <h3>병원코디네이터 최종합격</h3>
+          <p class="cred-issuer">한국교육검정원</p>
+          <p class="cred-note">한국교육검정원 시행 · 자격증 취득 완료</p>
+        </article>
+
+        <article class="credential--featured">
+          <div class="cred-top">
+            <span class="cred-date">2026.02</span>
+            <span class="badge badge-private">민간자격</span>
+          </div>
+          <span class="cred-ribbon">Certified</span>
+          <h3>병원코디네이터CS 최종합격</h3>
+          <p class="cred-issuer">한국교육검정원</p>
+          <p class="cred-note">한국교육검정원 시행 · 자격증 취득 완료</p>
+        </article>
+
+        <article class="credential--featured">
+          <div class="cred-top">
+            <span class="cred-date">2024.07</span>
+            <span class="badge badge-honor">장학</span>
+          </div>
+          <span class="cred-ribbon">Honors</span>
+          <h3>경기도민회 장학회 장학생 선발</h3>
+          <p class="cred-issuer">경기도민회</p>
+          <p class="cred-note">성적 장학생 선발</p>
+        </article>
       </div>
     </section>
 
-    <!-- 자기소개서 섹션 -->
-    <section id="statement" class="space-y-6 scroll-mt-24">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-line pb-4">
+    <!-- 자기소개서 -->
+    <section id="statement" class="section" aria-labelledby="statement-title">
+      <div class="statement-head">
         <div>
-          <span class="text-xs font-display font-semibold text-forest-800 tracking-widest uppercase">Personal Statement</span>
-          <h2 class="text-2xl font-bold text-ink mt-1">자기소개서</h2>
+          <span class="section-kicker">Personal Statement</span>
+          <h2 class="section-title" id="statement-title">자기소개서</h2>
         </div>
 
-        <div class="flex flex-wrap gap-1.5 no-print" role="group" aria-label="자기소개서 문항 필터">
-          <button type="button" onclick="setChapter('all')" data-chapter="all" class="chapter-btn active px-3.5 py-2 rounded-full text-xs font-medium border border-line bg-white text-ink transition cursor-pointer">전체 보기</button>
-          <button type="button" onclick="setChapter('01')" data-chapter="01" class="chapter-btn px-3.5 py-2 rounded-full text-xs font-medium border border-line bg-white text-ink hover:border-forest-800 transition cursor-pointer">01 실행력·자신감</button>
-          <button type="button" onclick="setChapter('02')" data-chapter="02" class="chapter-btn px-3.5 py-2 rounded-full text-xs font-medium border border-line bg-white text-ink hover:border-forest-800 transition cursor-pointer">02 자격·성실함</button>
-          <button type="button" onclick="setChapter('03')" data-chapter="03" class="chapter-btn px-3.5 py-2 rounded-full text-xs font-medium border border-line bg-white text-ink hover:border-forest-800 transition cursor-pointer">03 원무과·협회 실습</button>
-          <button type="button" onclick="setChapter('04')" data-chapter="04" class="chapter-btn px-3.5 py-2 rounded-full text-xs font-medium border border-line bg-white text-ink hover:border-forest-800 transition cursor-pointer">04 원무 가치·포부</button>
+        <div class="chapter-nav no-print" role="group" aria-label="자기소개서 문항 필터">
+          <button type="button" class="chapter-btn active" data-chapter="all" onclick="setChapter('all')">전체 보기</button>
+          <button type="button" class="chapter-btn" data-chapter="01" onclick="setChapter('01')">01 실행력·자신감</button>
+          <button type="button" class="chapter-btn" data-chapter="02" onclick="setChapter('02')">02 자격·성실함</button>
+          <button type="button" class="chapter-btn" data-chapter="03" onclick="setChapter('03')">03 원무과·협회 실습</button>
+          <button type="button" class="chapter-btn" data-chapter="04" onclick="setChapter('04')">04 원무 가치·포부</button>
         </div>
       </div>
 
-      <div class="space-y-5">
-        <article data-panel="01" class="statement-panel editorial-card p-6 sm:p-8 space-y-3.5">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div class="flex items-center gap-3">
-              <span class="font-serif italic text-lg font-semibold text-forest-800">01.</span>
-              <h3 class="text-lg font-bold text-ink">걱정보다 행동으로 증명하는 실행력과 건강한 자신감</h3>
+      <div class="statement-list">
+        <article class="card statement-panel" data-panel="01">
+          <div class="panel-head">
+            <div class="panel-title-row">
+              <span class="panel-num">01.</span>
+              <h3>걱정보다 행동으로 증명하는 실행력과 건강한 자신감</h3>
             </div>
-            <div class="flex gap-1.5">
-              <span class="px-2.5 py-0.5 rounded-full bg-forest-50 text-forest-800 text-[11px] font-medium">#직접부딪히는실행력</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-sand text-ink text-[11px] font-medium">#건강한자신감</span>
+            <div class="panel-tags">
+              <span class="panel-tag forest">#직접부딪히는실행력</span>
+              <span class="panel-tag sand">#건강한자신감</span>
             </div>
           </div>
-          <p class="text-muted text-[15px] leading-[1.9]">
-            어린 시절부터 머릿속으로만 걱정하며 시간을 보내기보다, 일단 직접 부딪히고 몸으로 경험하며 제 것으로 만들어야 직성이 풀리는 성격이었습니다. 이러한 태도는 학창 시절을 거치며 저만의 단단한 생활 습관으로 자리 잡았고, 보건관리학을 전공하며 진로를 구체적으로 그려나갈 때 가장 큰 힘이 되어 주었습니다. 주변 사람들로부터 가장 많이 듣는 이야기 역시 "긍정적이고 자신감이 넘친다"는 말입니다. 낯선 환경이나 새로운 과제를 마주하더라도 주저하기보다 "해내면서 익히면 된다"는 마음으로 차근차근 풀어나갑니다. 상대를 편견 없이 진심으로 대하는 태도와 어떤 상황에서도 쉽게 위축되지 않는 단단함은, 입사 후 새로운 병원 시스템에 빠르게 적응하고 함께 일하는 동료들과 긍정적인 호흡을 맞추는 든든한 바탕이 될 것입니다.
+          <p class="panel-body">
+            어린 시절부터 머릿속으로만 걱정하며 시간을 보내기보다, 일단 직접 부딪히고 몸으로 경험하며
+            제 것으로 만들어야 직성이 풀리는 성격이었습니다. 이러한 태도는 학창 시절을 거치며 저만의
+            단단한 생활 습관으로 자리 잡았고, 보건관리학을 전공하며 진로를 구체적으로 그려나갈 때 가장 큰
+            힘이 되어 주었습니다. 주변 사람들로부터 가장 많이 듣는 이야기 역시 "긍정적이고 자신감이
+            넘친다"는 말입니다. 낯선 환경이나 새로운 과제를 마주하더라도 주저하기보다 "해내면서 익히면
+            된다"는 마음으로 차근차근 풀어나갑니다. 상대를 편견 없이 진심으로 대하는 태도와 어떤
+            상황에서도 쉽게 위축되지 않는 단단함은, 입사 후 새로운 병원 시스템에 빠르게 적응하고 함께
+            일하는 동료들과 긍정적인 호흡을 맞추는 든든한 바탕이 될 것입니다.
           </p>
         </article>
 
-        <article data-panel="02" class="statement-panel editorial-card p-6 sm:p-8 space-y-3.5">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div class="flex items-center gap-3">
-              <span class="font-serif italic text-lg font-semibold text-forest-800">02.</span>
-              <h3 class="text-lg font-bold text-ink">현장에서 통하는 실무형 인재를 향한 치열한 준비와 성실함</h3>
+        <article class="card statement-panel" data-panel="02">
+          <div class="panel-head">
+            <div class="panel-title-row">
+              <span class="panel-num">02.</span>
+              <h3>현장에서 통하는 실무형 인재를 향한 치열한 준비와 성실함</h3>
             </div>
-            <div class="flex gap-1.5">
-              <span class="px-2.5 py-0.5 rounded-full bg-forest-50 text-forest-800 text-[11px] font-medium">#자격3종취득</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-sand text-ink text-[11px] font-medium">#성적장학생</span>
+            <div class="panel-tags">
+              <span class="panel-tag forest">#자격5종취득</span>
+              <span class="panel-tag forest">#병원행정사_건강보험사</span>
+              <span class="panel-tag sand">#성적장학생</span>
             </div>
           </div>
-          <p class="text-muted text-[15px] leading-[1.9]">
-            대학에 입학한 이후 막연하게 학교생활만 이어가기보다, 병원 현장에 들어섰을 때 곧바로 제 몫을 해낼 수 있는 실무 역량을 갖추고자 마음먹었습니다. 고민만 길게 하기보다 곧바로 실행에 옮긴 덕분에 병원코디네이터, 병원원무행정전문가 1급, 병원코디네이터CS 자격증을 취득하며 원무 행정과 환자 응대 전반의 기초를 탄탄하게 다졌습니다. 이 과정은 단순히 이력서 한 줄을 채우기 위한 준비가 아니라, 병원의 첫 창구에서 환자와 보호자를 마주할 때 정확하고 매끄럽게 응대하기 위한 실질적인 훈련이었습니다. 또한 학업과 진로 준비에 꾸준히 매진한 결과 2024년 7월에는 경기도민회 장학회 성적 장학생으로 선정되었습니다. 스스로 목표를 세우고 성실하게 결과를 만들어낸 경험은 앞으로 직장 생활에서 마주할 어떤 과제 앞에서도 흔들리지 않고 끝까지 해내는 저만의 자산이 되었습니다.
+          <p class="panel-body">
+            대학에 입학한 이후 막연하게 학교생활만 이어가기보다, 병원 현장에 들어섰을 때 곧바로 제 몫을
+            해낼 수 있는 실무 역량을 갖추고자 마음먹었습니다. 고민만 길게 하기보다 곧바로 실행에 옮긴 덕분에
+            병원코디네이터, 병원원무행정전문가 1급, 병원코디네이터CS 자격증을 취득하며 원무 행정과 환자
+            응대의 기초를 탄탄하게 다졌습니다. 여기서 멈추지 않고 이번에는 병원행정사와 건강보험사
+            자격시험까지 최종 합격하며, 원무·보험청구·환자응대 전반의 실무 기반을 한층 더 단단히
+            쌓았습니다. 자격 공부는 단순히 이력서 한 줄을 채우기 위한 과정이 아니라, 병원의 첫 창구에서
+            환자와 보호자를 마주할 때 정확하고 매끄럽게 응대하기 위한 실질적인 훈련이었습니다. 또한 학업과
+            진로 준비에 꾸준히 매진한 결과 2024년 7월에는 경기도민회 장학회 성적 장학생으로
+            선정되었습니다. 스스로 목표를 세우고 성실하게 결과를 만들어낸 경험은 앞으로 직장 생활에서
+            마주할 어떤 과제 앞에서도 흔들리지 않고 끝까지 해내는 저만의 자산이 되었습니다.
           </p>
         </article>
 
-        <article data-panel="03" class="statement-panel editorial-card p-6 sm:p-8 space-y-3.5">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div class="flex items-center gap-3">
-              <span class="font-serif italic text-lg font-semibold text-forest-800">03.</span>
-              <h3 class="text-lg font-bold text-ink">원무과 실습 1개월과 협회 실습 1개월로 다진 현장 감각</h3>
+        <article class="card statement-panel" data-panel="03">
+          <div class="panel-head">
+            <div class="panel-title-row">
+              <span class="panel-num">03.</span>
+              <h3>원무과 실습 1개월과 협회 실습 1개월로 다진 현장 감각</h3>
             </div>
-            <div class="flex gap-1.5">
-              <span class="px-2.5 py-0.5 rounded-full bg-forest-50 text-forest-800 text-[11px] font-medium">#원무과1개월</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-sand text-ink text-[11px] font-medium">#협회1개월</span>
+            <div class="panel-tags">
+              <span class="panel-tag forest">#원무과1개월</span>
+              <span class="panel-tag sand">#협회1개월</span>
             </div>
           </div>
-          <p class="text-muted text-[15px] leading-[1.9]">
-            이론으로 배운 내용을 실제 업무 흐름과 연결하기 위해 원무과 실습 1개월과 협회 실습 1개월을 거치며 현장의 호흡을 익혔습니다. 원무과 실습 1개월 동안에는 내원객 안내와 접수·수납 절차, 진료 예약 및 제증명·청구 관련 실무 흐름을 가까이서 접하며, 작은 실수 하나가 환자 대기 시간과 행정 정확도에 미치는 영향을 체감했습니다. 이어진 협회 실습 1개월에서는 행정 문서 관리와 관련 안내 업무, 기관 내외 소통 체계를 경험하며 보건의료 분야의 제도적·행정적 맥락을 한층 넓게 이해할 수 있었습니다. 두 번의 1개월 실습은 병원 내부 창구의 세밀한 응대부터 유관 기관과의 행정 조율까지 균형 있게 바라보는 시야를 길러주었습니다.
+          <p class="panel-body">
+            이론으로 배운 내용을 실제 업무 흐름과 연결하기 위해 원무과 실습 1개월과 협회 실습 1개월을
+            거치며 현장의 호흡을 익혔습니다. 원무과 실습 1개월 동안에는 내원객 안내와 접수·수납 절차,
+            진료 예약 및 제증명·청구 관련 실무 흐름을 가까이서 접하며, 작은 실수 하나가 환자 대기 시간과
+            행정 정확도에 미치는 영향을 체감했습니다. 이어진 협회 실습 1개월에서는 행정 문서 관리와 관련
+            안내 업무, 기관 내외 소통 체계를 경험하며 보건의료 분야의 제도적·행정적 맥락을 한층 넓게
+            이해할 수 있었습니다. 두 번의 1개월 실습은 병원 내부 창구의 세밀한 응대부터 유관 기관과의
+            행정 조율까지 균형 있게 바라보는 시야를 길러주었습니다.
           </p>
         </article>
 
-        <article data-panel="04" class="statement-panel editorial-card p-6 sm:p-8 space-y-3.5">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div class="flex items-center gap-3">
-              <span class="font-serif italic text-lg font-semibold text-forest-800">04.</span>
-              <h3 class="text-lg font-bold text-ink">환자에게 안도감을 전하고 조직에 신뢰를 남기는 원무 인재</h3>
+        <article class="card statement-panel" data-panel="04">
+          <div class="panel-head">
+            <div class="panel-title-row">
+              <span class="panel-num">04.</span>
+              <h3>환자에게 안도감을 전하고 조직에 신뢰를 남기는 원무 인재</h3>
             </div>
-            <div class="flex gap-1.5">
-              <span class="px-2.5 py-0.5 rounded-full bg-forest-50 text-forest-800 text-[11px] font-medium">#병원의첫인상</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-sand text-ink text-[11px] font-medium">#신뢰와책임</span>
+            <div class="panel-tags">
+              <span class="panel-tag forest">#병원의첫인상</span>
+              <span class="panel-tag sand">#신뢰와책임</span>
             </div>
           </div>
-          <p class="text-muted text-[15px] leading-[1.9]">
-            병원은 몸이 불편하거나 마음이 불안한 환자와 보호자가 가장 긴장한 상태로 찾아오는 공간이며, 그 최전선에서 환자를 가장 먼저 맞이하는 원무과는 병원의 첫인상과 신뢰도를 결정짓는 중요한 자리라고 생각합니다. 저는 과장된 말이나 형식적인 응대보다, 차분하고 정확한 행정 처리와 진정성 있는 태도로 방문객에게 안도감을 주는 실무자가 되고 싶습니다. 입사 초기 거대한 의료 현장 속에서 새롭게 배워야 할 업무가 많더라도, 특유의 끈기와 빠른 습득력으로 하나씩 정확히 익히겠습니다. 동료들에게는 믿고 함께 일할 수 있는 든든한 구성원이 되고, 병원에는 "참 잘 뽑았다"는 확신을 주는 원무 인재로 성장하겠습니다.
+          <p class="panel-body">
+            병원은 몸이 불편하거나 마음이 불안한 환자와 보호자가 가장 긴장한 상태로 찾아오는 공간이며,
+            그 최전선에서 환자를 가장 먼저 맞이하는 원무과는 병원의 첫인상과 신뢰도를 결정짓는 중요한
+            자리라고 생각합니다. 저는 과장된 말이나 형식적인 응대보다, 차분하고 정확한 행정 처리와 진정성
+            있는 태도로 방문객에게 안도감을 주는 실무자가 되고 싶습니다. 입사 초기 거대한 의료 현장 속에서
+            새롭게 배워야 할 업무가 많더라도, 특유의 끈기와 빠른 습득력으로 하나씩 정확히 익히겠습니다.
+            동료들에게는 믿고 함께 일할 수 있는 든든한 구성원이 되고, 병원에는 "참 잘 뽑았다"는 확신을
+            주는 원무 인재로 성장하겠습니다.
           </p>
         </article>
       </div>
@@ -508,113 +1661,140 @@
 
   </main>
 
-  <footer class="border-t border-line py-8 text-center text-xs text-muted">
-    <p class="font-display tracking-wider">© 2026 KIM JI YEON · HOSPITAL ADMINISTRATION PORTFOLIO</p>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Kim Ji Yeon · Hospital Administration Portfolio</p>
+    </div>
   </footer>
 
-  <div
-    id="toast"
-    role="status"
-    aria-live="polite"
-    class="fixed bottom-6 left-1/2 -translate-x-1/2 px-4 py-2.5 rounded-full bg-forest-900 text-white text-xs font-medium shadow-lg opacity-0 pointer-events-none transition-opacity duration-200 z-50 no-print"
-  >
-    복사되었습니다.
-  </div>
+  <div id="toast" class="toast no-print" role="status" aria-live="polite">복사되었습니다.</div>
 
   <script>
+    /* ---------- 타이핑 효과 (초기 텍스트는 HTML에 있어 인쇄·JS 실패 시에도 보임) ---------- */
     (function () {
-      const line1Text = '첫 응대부터,';
-      const line2Text = '신뢰를 만듭니다.';
-      const line1El = document.getElementById('typed-line-1');
-      const line2El = document.getElementById('typed-line-2');
-      const caret1El = document.getElementById('caret-line-1');
-      const caret2El = document.getElementById('caret-line-2');
+      var line1 = document.getElementById('typed-1');
+      var line2 = document.getElementById('typed-2');
+      var caret1 = document.getElementById('caret-1');
+      var caret2 = document.getElementById('caret-2');
+      if (!line1 || !line2 || !caret1 || !caret2) return;
 
-      if (!line1El || !line2El || !caret1El || !caret2El) return;
+      var text1 = line1.textContent;
+      var text2 = line2.textContent;
 
-      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        line1El.textContent = line1Text;
-        line2El.textContent = line2Text;
-        caret1El.classList.add('hidden');
-        caret2El.classList.remove('hidden');
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce) {
+        caret1.hidden = true;
+        caret2.hidden = true;
         return;
       }
 
-      let idx1 = 0;
-      let idx2 = 0;
+      line1.textContent = '';
+      line2.textContent = '';
+      caret2.hidden = true;
 
-      function typeSecondLine() {
-        caret1El.classList.add('hidden');
-        caret2El.classList.remove('hidden');
+      var i1 = 0;
+      var i2 = 0;
 
-        if (idx2 < line2Text.length) {
-          const ch = line2Text.charAt(idx2);
-          line2El.textContent += ch;
-          idx2 += 1;
-
-          let delay = 105 + Math.floor(Math.random() * 45);
+      function typeSecond() {
+        caret1.hidden = true;
+        caret2.hidden = false;
+        if (i2 < text2.length) {
+          var ch = text2.charAt(i2);
+          line2.textContent += ch;
+          i2 += 1;
+          var delay = 105 + Math.floor(Math.random() * 45);
           if (ch === ' ') delay = 65;
           if (ch === '.') delay = 240;
-
-          setTimeout(typeSecondLine, delay);
+          setTimeout(typeSecond, delay);
         }
       }
 
-      function typeFirstLine() {
-        if (idx1 < line1Text.length) {
-          const ch = line1Text.charAt(idx1);
-          line1El.textContent += ch;
-          idx1 += 1;
-
-          let delay = 105 + Math.floor(Math.random() * 45);
+      function typeFirst() {
+        if (i1 < text1.length) {
+          var ch = text1.charAt(i1);
+          line1.textContent += ch;
+          i1 += 1;
+          var delay = 105 + Math.floor(Math.random() * 45);
           if (ch === ' ') delay = 65;
           if (ch === ',') delay = 260;
-
-          setTimeout(typeFirstLine, delay);
+          setTimeout(typeFirst, delay);
         } else {
-          setTimeout(typeSecondLine, 340);
+          setTimeout(typeSecond, 340);
         }
       }
 
-      setTimeout(typeFirstLine, 260);
+      setTimeout(typeFirst, 260);
     })();
 
+    /* ---------- 진행 바 ---------- */
     function updateProgressBar() {
-      try {
-        const winScroll = document.documentElement.scrollTop || document.body.scrollTop || 0;
-        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-        const scrolled = height > 0 ? Math.min(100, Math.max(0, (winScroll / height) * 100)) : 0;
-        const bar = document.getElementById('progress-bar');
-        if (bar) bar.style.width = scrolled + '%';
-      } catch (err) {}
+      var top = window.pageYOffset || document.documentElement.scrollTop || 0;
+      var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      var pct = height > 0 ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+      var bar = document.getElementById('progress-bar');
+      if (bar) bar.style.width = pct + '%';
     }
-
     window.addEventListener('scroll', updateProgressBar, { passive: true });
-    window.addEventListener('resize', updateProgressBar, { passive: true });
+    window.addEventListener('resize', updateProgressBar);
     window.addEventListener('load', updateProgressBar);
 
-    let toastTimer = null;
+    /* ---------- 현재 섹션 표시 ---------- */
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+      if (!links.length || !('IntersectionObserver' in window)) return;
+      var map = {};
+      links.forEach(function (a) {
+        map[a.getAttribute('href').slice(1)] = a;
+      });
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          links.forEach(function (a) { a.removeAttribute('aria-current'); });
+          var link = map[entry.target.id];
+          if (link) link.setAttribute('aria-current', 'true');
+        });
+      }, { rootMargin: '-30% 0px -60% 0px' });
+      ['profile', 'competencies', 'experience', 'credentials', 'statement'].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) observer.observe(el);
+      });
+    })();
+
+    /* ---------- 복사 / 토스트 ---------- */
+    var toastTimer = null;
     function showToast(message) {
+      var toast = document.getElementById('toast');
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.add('show');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+    }
+
+    function fallbackCopy(text, message) {
       try {
-        const toast = document.getElementById('toast');
-        if (!toast) return;
-        toast.textContent = message;
-        toast.classList.remove('opacity-0');
-        if (toastTimer) clearTimeout(toastTimer);
-        toastTimer = setTimeout(function () {
-          toast.classList.add('opacity-0');
-        }, 2000);
-      } catch (err) {}
+        var area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.top = '-1000px';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        document.execCommand('copy');
+        document.body.removeChild(area);
+        showToast(message);
+      } catch (err) {
+        showToast('복사할 수 없습니다.');
+      }
     }
 
     function copyValue(text, message) {
       try {
-        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function' && window.isSecureContext) {
+        if (navigator.clipboard && window.isSecureContext) {
           navigator.clipboard.writeText(text).then(function () {
             showToast(message);
-          }).catch(function () {
-            fallbackCopy(text, message);
-          });
+          }).catch(function () { fallbackCopy(text, message); });
         } else {
           fallbackCopy(text, message);
         }
@@ -623,40 +1803,19 @@
       }
     }
 
-    function fallbackCopy(text, message) {
-      try {
-        const textarea = document.createElement('textarea');
-        textarea.value = text;
-        textarea.setAttribute('readonly', '');
-        textarea.style.position = 'fixed';
-        textarea.style.opacity = '0';
-        document.body.appendChild(textarea);
-        textarea.select();
-        document.execCommand('copy');
-        document.body.removeChild(textarea);
-        showToast(message);
-      } catch (err) {
-        showToast('복사할 수 없습니다.');
-      }
-    }
-
+    /* ---------- 문항 필터 ---------- */
     function setChapter(chapter) {
-      try {
-        document.querySelectorAll('.chapter-btn').forEach(function (btn) {
-          btn.classList.toggle('active', btn.dataset.chapter === chapter);
-        });
-        document.querySelectorAll('.statement-panel').forEach(function (panel) {
-          panel.style.display = (chapter === 'all' || panel.dataset.panel === chapter) ? '' : 'none';
-        });
-      } catch (err) {}
+      document.querySelectorAll('.chapter-btn').forEach(function (btn) {
+        btn.classList.toggle('active', btn.dataset.chapter === chapter);
+      });
+      document.querySelectorAll('.statement-panel').forEach(function (panel) {
+        panel.style.display = (chapter === 'all' || panel.dataset.panel === chapter) ? '' : 'none';
+      });
     }
 
     function handlePrint() {
-      try {
-        window.print();
-      } catch (err) {
-        showToast('인쇄 창을 열 수 없습니다.');
-      }
+      try { window.print(); }
+      catch (err) { showToast('인쇄 창을 열 수 없습니다.'); }
     }
   </script>
 </body>
